@@ -1,1 +1,4 @@
 # ShipArgo-dataset
+ShipArgo is a multimodal oceanographic dataset developed to investigate ship-induced disturbances in the deep ocean through large-scale spatiotemporal matching of Automatic Identification System (AIS) records and Argo profiles. The dataset covers the North Pacific Ocean from 2015 to 2025 and comprises 15,671 matched profiles involving 531 Argo floats and 8,191 ships. By integrating ship motion information, vessel characteristics, and vertical temperature and salinity observations extending to 1,000 m, ShipArgo provides a data foundation for investigating ship–ocean interactions, identifying deep-ocean disturbance signatures, analyzing their relationships with ship characteristics and ocean dynamics, and developing AI-based models for vertical salinity reconstruction.
+
+If you are interested in the ShipArgo dataset or would like to request access, please contact us at liborui1129@stu.ouc.edu.cn.
